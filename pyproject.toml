@@ -1,0 +1,49 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "inspect-uncensoredlabs"
+version = "0.1.0"
+description = "Inspect AI Model API extension for UncensoredLabs (abliterated and standard OpenAI-compatible models)."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+dependencies = [
+    "inspect-ai>=0.3.100",
+    "openai>=1.50.0",
+    "typing-extensions>=4.8.0",
+]
+
+[project.urls]
+Homepage = "https://uncensoredlabs.dev"
+Documentation = "https://uncensoredlabs.dev/docs"
+Repository = "https://github.com/UncensoredLabs/inspect-uncensoredlabs"
+Issues = "https://github.com/UncensoredLabs/inspect-uncensoredlabs/issues"
+
+[project.entry-points.inspect_ai]
+uncensoredlabs = "inspect_uncensoredlabs._registry"
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "pytest-asyncio>=0.23",
+    "ruff>=0.6",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 88
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+markers = [
+    "api: tests that require a live UNCENSOREDLABS_API_KEY and network access",
+]
