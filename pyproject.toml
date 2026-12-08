@@ -18,8 +18,8 @@ dependencies = [
 [project.urls]
 Homepage = "https://uncensoredlabs.dev"
 Documentation = "https://uncensoredlabs.dev/docs"
-Repository = "https://github.com/UncensoredLabs/inspect-uncensoredlabs"
-Issues = "https://github.com/UncensoredLabs/inspect-uncensoredlabs/issues"
+Repository = "https://github.com/xenxenxen00/inspect-uncensoredlabs"
+Issues = "https://github.com/xenxenxen00/inspect-uncensoredlabs/issues"
 
 [project.entry-points.inspect_ai]
 uncensoredlabs = "inspect_uncensoredlabs._registry"

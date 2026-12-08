@@ -13,7 +13,7 @@
 ## Installation
 
 ```bash
-pip install git+https://github.com/UncensoredLabs/inspect-uncensoredlabs.git
+pip install git+https://github.com/xenxenxen00/inspect-uncensoredlabs.git
 ```
 
 ## Quickstart
